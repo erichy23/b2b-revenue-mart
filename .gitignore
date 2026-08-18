@@ -224,3 +224,4 @@ logs/
 .user.yml
 profiles.yml
 
+.DS_Store
